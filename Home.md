@@ -1,6 +1,6 @@
 # Data Opener Guide
 
-Welcome to the data-opener-hackathon wiki! This is where you can find info about the event and the project.
+Welcome to the data-opener-hackathon wiki! This is where you can find info about the event and the project. The wiki will be updated as we get closer to the event. If you have ideas about the event or the project, put it here!
 
 The goal of this project is to create a one-stop guide for opening up a dataset with the Newport Data Project. The guide will live on a page on the website, so it's gotta look pretty too!
 
