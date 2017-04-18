@@ -17,3 +17,6 @@ In addition to the prerequisites, it might be helpful to do some research before
 1. Check out the [open data handbook](http://opendatahandbook.org/guide/en/). **Spoiler Alert:** we're basically trying to do this, just specific to our team and local community.
 2. [Brush up](https://www.w3schools.com/howto/default.asp) on your html (and css and javascript) like it's [1999](https://xkcd.com/855/).
 3. **Advanced Topic:** Our website is built with [Jekyll](http://jekyllrb.com), so if you're interested in the mechanics, [read the docs](http://jekyllrb.com/docs/home/).
+
+## Hackathon Tools
+We're going to be using GitHub and this repository for most of the work. If you need a refresher/introduction to git, read [this guide](https://guides.github.com/activities/hello-world/) to get started. We've also got a [slack channel](https://newportdataproject.slack.com/messages/C50A0SRMH/) for conversations.
